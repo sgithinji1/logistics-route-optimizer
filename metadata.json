@@ -1,0 +1,10 @@
+{
+  "name": "Logistics Route Optimizer",
+  "description": "An intelligent logistics fleet tracking and route optimization system with real-time simulated telemetry and Gemini-powered routing engines.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
